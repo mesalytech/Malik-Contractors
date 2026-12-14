@@ -55,7 +55,7 @@ function count(el) {
 const PH = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a2300"/><stop offset="1" stop-color="#0b0b0c"/></linearGradient></defs><rect width="800" height="600" fill="url(#g)"/><g fill="none" stroke="#f7c600" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M250 400V270h300v130M225 275l175-110 175 110M360 400v-70h80v70"/></g></svg>');
 function fixImg(img) {
   const go = () => {
-    if (!img.dataset.t) { img.dataset.t = 1; const s = img.getAttribute('src'); if (!/^(https?:|data:)/.test(s)) { img.src = 'https://malikcontractors.netlify.app/' + s; return; } }
+    if (!img.dataset.t) { img.dataset.t = 1; const s = img.getAttribute('src'); if (!/^(https?:|data:)/.test(s)) { img.src = 'https://malikcontractors.workers.dev/' + s; return; } }
     img.onerror = null; img.src = PH;
   };
   img.addEventListener('error', go);
